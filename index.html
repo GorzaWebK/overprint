@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="description" content="Overprint: a co-op puzzle-platformer printed in two inks inside a risograph zine. Pinky stands on pink, Teal stands on teal, and purple holds you both.">
+  <meta name="theme-color" content="#2b2825">
+  <title>Overprint</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./src/ui/style.css">
+</head>
+<body>
+  <div id="desk">
+    <div id="stage" aria-live="polite">
+      <canvas id="game" aria-label="The printed page you're playing"></canvas>
+      <div id="hudbar" hidden></div>
+      <div id="touch" hidden></div>
+      <div id="ui"></div>
+    </div>
+  </div>
+  <noscript><p style="color:#fff;font-family:monospace;padding:2em">Overprint needs JavaScript switched on.</p></noscript>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

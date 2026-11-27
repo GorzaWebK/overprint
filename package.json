@@ -1,0 +1,17 @@
+{
+  "name": "overprint",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A two-ink co-op puzzle-platformer printed inside a risograph zine.",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview --host",
+    "test": "node --test tests/*.test.js",
+    "solve": "node tools/solve.mjs"
+  },
+  "devDependencies": {
+    "vite": "^7.3.8"
+  }
+}
